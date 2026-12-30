@@ -1,0 +1,7 @@
+ticker,asset_name,asset_type,sector,quantity,avg_buy_price,current_price,purchase_date,notes
+RELIANCE,Reliance Industries,Equity,Energy,12,2450,2890,2026-01-12,Illustrative sample
+TCS,Tata Consultancy Services,Equity,Information Technology,8,3620,3415,2026-02-03,Illustrative sample
+INFY,Infosys,Equity,Information Technology,15,1480,1625,2026-02-18,Illustrative sample
+HDFCBANK,HDFC Bank,Equity,Financials,20,1580,1710,2026-03-04,Illustrative sample
+GOLDBEES,Nippon India ETF Gold BeES,ETF,Commodities,40,62,68.5,2026-03-21,Illustrative sample
+ITBEES,Nippon India ETF Nifty IT,ETF,Information Technology,25,39,43.2,2026-04-02,Illustrative sample
