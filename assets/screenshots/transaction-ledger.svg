@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#f3f6fa"/><rect width="1200" height="64" fill="#14243a"/>
+<text x="42" y="42" fill="#fff" font-family="Arial" font-size="25" font-weight="700">FinSight</text>
+<text x="210" y="41" fill="#c6d2df" font-family="Arial" font-size="15">V2 · Transaction Ledger</text>
+<text x="42" y="112" fill="#17243a" font-family="Arial" font-size="30" font-weight="700">Transaction Ledger</text>
+<text x="42" y="142" fill="#6c7a8e" font-family="Arial" font-size="15">Weighted-average cost · Realised P/L · Cash flow tracking</text>
+<g font-family="Arial"><rect x="42" y="175" width="260" height="105" rx="12" fill="#fff" stroke="#dfe6ee"/><text x="62" y="210" fill="#748196" font-size="14">Realised P/L</text><text x="62" y="252" fill="#16845b" font-size="27" font-weight="700">+₹4,250.00</text>
+<rect x="322" y="175" width="260" height="105" rx="12" fill="#fff" stroke="#dfe6ee"/><text x="342" y="210" fill="#748196" font-size="14">Net cash flow</text><text x="342" y="252" fill="#17243a" font-size="27" font-weight="700">−₹18,500</text>
+<rect x="602" y="175" width="260" height="105" rx="12" fill="#fff" stroke="#dfe6ee"/><text x="622" y="210" fill="#748196" font-size="14">Open positions</text><text x="622" y="252" fill="#17243a" font-size="27" font-weight="700">4</text>
+<rect x="882" y="175" width="276" height="105" rx="12" fill="#fff" stroke="#dfe6ee"/><text x="902" y="210" fill="#748196" font-size="14">Transactions</text><text x="902" y="252" fill="#17243a" font-size="27" font-weight="700">18</text></g>
+<rect x="42" y="310" width="520" height="330" rx="12" fill="#fff" stroke="#dfe6ee"/><rect x="582" y="310" width="576" height="330" rx="12" fill="#fff" stroke="#dfe6ee"/>
+<g font-family="Arial" fill="#17243a"><text x="66" y="352" font-size="20" font-weight="700">Open positions</text><text x="606" y="352" font-size="20" font-weight="700">Transaction activity</text></g>
+<g font-family="Arial" font-size="14" fill="#64748b"><text x="66" y="398">Ticker</text><text x="205" y="398">Quantity</text><text x="310" y="398">Avg. cost</text><text x="430" y="398">Cost basis</text>
+<text x="66" y="450" fill="#17243a">INFY</text><text x="205" y="450">12</text><text x="310" y="450">₹1,420</text><text x="430" y="450">₹17,040</text>
+<text x="66" y="505" fill="#17243a">RELIANCE</text><text x="205" y="505">8</text><text x="310" y="505">₹2,610</text><text x="430" y="505">₹20,880</text>
+<text x="66" y="560" fill="#17243a">TCS</text><text x="205" y="560">5</text><text x="310" y="560">₹3,550</text><text x="430" y="560">₹17,750</text>
+<text x="606" y="398">Date</text><text x="735" y="398">Ticker</text><text x="840" y="398">Side</text><text x="930" y="398">Qty</text><text x="1000" y="398">Realised P/L</text>
+<text x="606" y="450" fill="#17243a">2026-12-28</text><text x="735" y="450">INFY</text><text x="840" y="450" fill="#16845b">SELL</text><text x="930" y="450">5</text><text x="1000" y="450" fill="#16845b">+₹850</text>
+<text x="606" y="505" fill="#17243a">2026-12-26</text><text x="735" y="505">TCS</text><text x="840" y="505" fill="#2563a6">BUY</text><text x="930" y="505">2</text><text x="1000" y="505">—</text>
+<text x="606" y="560" fill="#17243a">2026-12-22</text><text x="735" y="560">RELIANCE</text><text x="840" y="560" fill="#16845b">SELL</text><text x="930" y="560">3</text><text x="1000" y="560" fill="#16845b">+₹1,200</text></g>
+<text x="42" y="682" fill="#8794a6" font-family="Arial" font-size="13">Illustrative UI preview — sample figures, not live investment data.</text></svg>
