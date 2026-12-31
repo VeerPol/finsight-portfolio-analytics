@@ -3,7 +3,7 @@ from datetime import date
 from pathlib import Path
 import pandas as pd
 import streamlit as st
-from ledger_core import calculate_ledger, ledger_summary
+from ledger_core import calculate_ledger, ledger_summary, validate_transaction
 
 DB = Path(__file__).with_name('finsight.db')
 st.set_page_config(page_title='FinSight | Transaction Ledger', page_icon='🧾', layout='wide')
@@ -34,7 +34,9 @@ with st.form('transaction_form', clear_on_submit=True):
     submitted = st.form_submit_button('Save transaction', type='primary')
 if submitted:
     try:
-        candidate = pd.concat([data, pd.DataFrame([{'ticker':ticker.upper(), 'transaction_type':side, 'quantity':qty, 'price':price, 'transaction_date':str(trade_date), 'notes':notes}])], ignore_index=True)
+        item = {'ticker':ticker, 'transaction_type':side, 'quantity':qty, 'price':price, 'transaction_date':trade_date, 'notes':notes}
+        validate_transaction(item)
+        candidate = pd.concat([data, pd.DataFrame([{**item, 'ticker':ticker.upper(), 'transaction_date':str(trade_date)}])], ignore_index=True)
         calculate_ledger(candidate)
         with connect() as conn:
             conn.execute('INSERT INTO transactions (ticker, transaction_type, quantity, price, transaction_date, notes) VALUES (?, ?, ?, ?, ?, ?)', (ticker.strip().upper(), side, qty, price, str(trade_date), notes))
